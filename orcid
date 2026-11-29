@@ -91,7 +91,6 @@
           <span class="tag">AI / ML</span>
         </article>
       </div>
-      <p class="small-note">Project descriptions are intentionally high-level. Specific study details, collaborators, and results can be added as projects are approved for public sharing.</p>
     </section>
 
     <section class="section scholarship-section" id="scholarship">
@@ -115,4 +114,85 @@
             <article class="publication-item">
               <span class="pub-type">MODERATED POSTER CONTRIBUTION · ACC 2026</span>
               <strong>PROS1-Associated Venous Thromboembolism Risk Across Social Determinants of Health in 143,825 NIH All of Us Participants</strong>
-              <p>Sagoo
+              <p>Sagoo N, Sagoo R, LeGate JF, <b>Maluli IA</b>, et al. <i>JACC.</i> 2026;87(13_Supplement).</p>
+            </article>
+            <article class="publication-item">
+              <span class="pub-type">PEER-REVIEWED ARTICLE · 2026</span>
+              <strong>Pediatric kidney health outcomes in communities impacted by chronic kidney disease of unknown etiology (CKDu): a systematic review</strong>
+              <p>Strasma A, Gerber A, <b>Maluli IA</b>, et al. <i>Pediatric Nephrology.</i> 2026;41:1303–1333.</p>
+              <a href="https://doi.org/10.1007/s00467-025-06965-1" target="_blank" rel="noopener noreferrer">Read publication ↗</a>
+            </article>
+            <article class="publication-item">
+              <span class="pub-type">PEER-REVIEWED ARTICLE · 2025</span>
+              <strong>A Machine Learning Algorithm to Predict Medical Device Recall by the Food and Drug Administration</strong>
+              <p>Slivinskis VB, <b>Maluli IA</b>, Broder JS. <i>Western Journal of Emergency Medicine.</i> 2025;26(1).</p>
+              <a href="https://doi.org/10.5811/westjem.21238" target="_blank" rel="noopener noreferrer">Read publication ↗</a>
+            </article>
+            <article class="publication-item">
+              <span class="pub-type">PEER-REVIEWED ARTICLE · 2024</span>
+              <strong>Sacroiliac joint dysfunction: anatomy, pathophysiology, differential diagnosis, and treatment approaches</strong>
+              <p>Waldman LE, <b>Maluli I</b>, Moon CN, et al. <i>Skeletal Radiology.</i> 2024.</p>
+              <a href="https://doi.org/10.1007/s00256-024-04831-z" target="_blank" rel="noopener noreferrer">Read publication ↗</a>
+            </article>
+            <article class="publication-item">
+              <span class="pub-type">CONFERENCE ABSTRACT · 2024</span>
+              <strong>SAEM24 Abstracts</strong>
+              <p><i>Academic Emergency Medicine.</i> 2024;31(S1):8–401. Abstract No. 263, p. 128.</p>
+              <a href="https://doi.org/10.1111/acem.14906" target="_blank" rel="noopener noreferrer">View abstract collection ↗</a>
+            </article>
+            <article class="publication-item">
+              <span class="pub-type">PREPRINT · 2024</span>
+              <strong>Pediatric Kidney Injury in Communities Impacted by Chronic Kidney Disease of Unknown Etiology (CKDu): A Comprehensive Systematic Review of Epidemiologic Studies</strong>
+              <p>Strasma A, Gerber A, Agi Maluli I, et al. medRxiv. 2024.</p>
+              <a href="https://doi.org/10.1101/2024.09.12.24313469" target="_blank" rel="noopener noreferrer">Read preprint ↗</a>
+            </article>
+          </div>
+          <p class="small-note">Author lists are abbreviated for readability. Please consult the linked publications for complete citations and author order.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section leadership-section" id="leadership">
+      <div class="section-kicker">04 / LEADERSHIP &amp; MEDICAL EDUCATION</div>
+      <div class="section-content two-column">
+        <div><h2>Building community<br><em>through medicine.</em></h2></div>
+        <div class="body-copy">
+          <p>Alongside research, I am involved in medical student leadership, institutional outreach, and peer-facing academic initiatives at TCU.</p>
+          <div class="role-list">
+            <article><span class="pub-type">OCTOBER 2025 – PRESENT</span><strong>Burnett Brand Ambassador</strong><p>Representing the Burnett School of Medicine at community events and supporting school initiatives.</p></article>
+            <article><span class="pub-type">STUDENT LEADERSHIP</span><strong>Research Co-Lead, Internal Medicine Student Interest Group</strong><p>Supporting student engagement in internal medicine research and scholarly opportunities.</p></article>
+            <article><span class="pub-type">MEDICAL EDUCATION &amp; MENTORSHIP</span><strong>NephSIM Nephrons — Mentee</strong><p>Selected as a mentee in NephSIM Nephrons, a virtual mentorship program designed to foster interest in nephrology.</p></article>
+          </div>
+          <div class="feature-box"><span class="pub-type">FEATURED BY TCU</span><strong>Interactive learning allows medical information to stick</strong><p>Featured in a TCU School of Medicine story discussing interactive learning and the medical student experience.</p><a href="https://mdschool.tcu.edu/news-item/interactive-learning-allows-medical-information-to-stick/" target="_blank" rel="noopener noreferrer">Read the TCU feature ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cv-section" id="cv">
+      <div class="section-kicker">05 / CURRICULUM VITAE</div>
+      <div class="cv-panel">
+        <div><p class="eyebrow">ACADEMIC BACKGROUND</p><h2>A record of learning<br>and contribution.</h2><p class="cv-copy">My CV includes education, research experience, scholarly work, leadership, and presentations.</p></div>
+        <div class="cv-action"><span class="cv-status">ACADEMIC CV</span><p>Download my curriculum vitae for additional details on education, research experience, publications, and leadership.</p><a class="button button-light" href="cv.pdf" download>Download CV ↓</a></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-kicker">06 / CONTACT</div>
+      <div class="contact-content">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Good work begins<br><em>with a conversation.</em></h2>
+        <p class="contact-copy">I welcome opportunities to connect with researchers, clinicians, and collaborators working across cardiovascular medicine, translational science, and medical AI.</p>
+        <div class="contact-links">
+          <a href="mailto:i.agimaluli@tcu.edu">Email <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/isabela-agi-maluli-017a29231/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://orcid.org/0009-0009-9404-1375" target="_blank" rel="noopener noreferrer">ORCID <span>↗</span></a>
+        </div>
+        <p class="edit-note">For professional inquiries, please use my TCU email address.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#home">IAM<span>.</span></a><p>© <span id="year">2026</span> Isabela Agi Maluli</p><a href="#home">Back to top ↑</a></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
